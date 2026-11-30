@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Backup Center – QR STUDIO PRO</title><link rel="stylesheet" href="css/style.css">
+</head><body><header><a class="brand" href="index.html">QR <span>STUDIO</span> PRO</a><nav><a href="index.html">Dashboard</a><a href="qr.html">QR</a><a href="barcode.html">Barcode</a><a href="labels.html">Etiketten</a><a href="numbers.html">Nummern</a><a href="archive.html">Archiv</a><a href="backup.html">Backup</a></nav></header>
+<main><div class="eyebrow">MODUL 06 · SICHERUNG</div><h1>Backup Center</h1><p>Exportiere deine lokalen Archivdaten oder stelle sie aus einer JSON-Sicherung wieder her.</p>
+<div class="panel"><h2>Backup erstellen</h2><p>Speichert alle Archiv-Einträge und den Nummernstand in einer JSON-Datei.</p><button id="exportBackup">Backup exportieren</button><hr style="border-color:var(--line);margin:24px 0"><h2>Backup wiederherstellen</h2><label for="backupFile">JSON-Backup auswählen</label><input id="backupFile" type="file" accept=".json,application/json"><button id="importBackup">Backup importieren</button><p class="muted">Achtung: Beim Import werden die aktuellen lokalen Daten nach Bestätigung ersetzt.</p></div>
+</main><footer>QR STUDIO PRO · Lokale Browser-Anwendung</footer>
+<script src="js/common.js"></script><script src="js/backup.js"></script></body></html>

@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barcode-Generator – QR STUDIO PRO</title><link rel="stylesheet" href="css/style.css">
+</head><body><header><a class="brand" href="index.html">QR <span>STUDIO</span> PRO</a><nav><a href="index.html">Dashboard</a><a href="qr.html">QR</a><a href="barcode.html">Barcode</a><a href="labels.html">Etiketten</a><a href="numbers.html">Nummern</a><a href="archive.html">Archiv</a><a href="backup.html">Backup</a></nav></header>
+<main><div class="eyebrow">MODUL 02 · BARCODE</div><h1>Barcode-Generator</h1><p>Erzeuge lineare Barcodes für Nummern und Kennzeichnungen.</p>
+<div class="panel"><label for="barcodeText">Nummer oder Text</label><input id="barcodeText" placeholder="z. B. ABC123456"><label for="barcodeType">Format</label><select id="barcodeType"><option>CODE128</option><option>CODE39</option><option>EAN13</option><option>EAN8</option><option>UPC</option><option>ITF</option></select><div class="row"><button id="makeBarcode">Barcode erstellen</button><button class="secondary" id="saveBarcode">SVG speichern</button></div><div class="preview"><svg id="barcodePreview"></svg></div></div>
+</main><footer>QR STUDIO PRO · Lokale Browser-Anwendung</footer>
+<script src="js/common.js"></script><script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script><script src="js/barcode.js"></script></body></html>
